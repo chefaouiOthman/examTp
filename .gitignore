@@ -1,0 +1,11 @@
+archives/
+cleaned/
+
+audit_arborescence.txt
+rapport_textes.txt
+analyse_grimoire.txt
+grimoire.txt
+
+.idea/
+__pycache__/
+*.pyc
